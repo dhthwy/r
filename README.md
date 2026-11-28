@@ -1,5 +1,11 @@
 # r
 
+https://www.youtube.com/watch?v=myJDBos5Vyw
+
+https://genius.com/Wheeler-walker-jr-fuck-you-bitch-lyrics
+
+---
+
 NO.
 
 Fuck off.
