@@ -1,5 +1,13 @@
 # r
 
+NO.
+
+Fuck off. Asshole.
+
+There's your answer.
+
+---
+
 That's their thing.
 
 You didn't leave me with a thing.
