@@ -6,9 +6,13 @@ er again. they're in pretty poor health.
 
 cant take care
 
+atleast they get help
+
+i wont have that.
+
 ---
 
-My tolerance for insider trading has long expired.
+My tolerance for insider trading has longth expired.
 
 https://www.youtube.com/watch?v=ggIl-dA27i8
 
