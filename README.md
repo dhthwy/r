@@ -4,6 +4,8 @@ My tolerance for insider trading has long expired.
 
 https://www.youtube.com/watch?v=RKMNPQ35OUc
 
+https://www.youtube.com/watch?v=THcs7T8wZAI
+
 ---
 
 https://www.youtube.com/watch?v=myJDBos5Vyw
