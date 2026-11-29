@@ -1,5 +1,13 @@
 # r
 
+probably last year before nursing home if not sooner.
+
+er again. they're in pretty poor health.
+
+cant take care
+
+---
+
 My tolerance for insider trading has long expired.
 
 https://www.youtube.com/watch?v=ggIl-dA27i8
