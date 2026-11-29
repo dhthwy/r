@@ -1,5 +1,11 @@
 # r
 
+My tolerance for insider trading has long expired.
+
+https://www.youtube.com/watch?v=RKMNPQ35OUc
+
+---
+
 https://www.youtube.com/watch?v=myJDBos5Vyw
 
 https://genius.com/Wheeler-walker-jr-fuck-you-bitch-lyrics
