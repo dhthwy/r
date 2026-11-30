@@ -1,5 +1,33 @@
 # r
 
+as I said, I didn't have any issues with help, at least not initially.
+
+That's why I did it.
+
+But their kindness is rudeness, greed, and indifference in disguise.
+
+You can do some horribly awful things under the guise of kindness.
+
+I didn't have years or lots to put to waste.
+
+Last year was far easier for me. Almost cake.
+
+This year, substantially more caregiving. Next year likely even worse.
+
+I don't believe this trend will improve.
+
+You have no idea how much you injured me.
+
+I went from hopeful.. to hopeless.
+
+---
+
+The same day as before may have been best.
+
+But there's no way for me to know that. And if I'm left alone with little to no time left, I just go.
+
+---
+
 probably last year before nursing home if not sooner.
 
 er again. they're in pretty poor health.
@@ -20,30 +48,3 @@ https://www.youtube.com/watch?v=RKMNPQ35OUc
 
 https://www.youtube.com/watch?v=THcs7T8wZAI
 
----
-
-https://www.youtube.com/watch?v=myJDBos5Vyw
-
-https://genius.com/Wheeler-walker-jr-fuck-you-bitch-lyrics
-
----
-
-NO.
-
-Fuck off.
-
-There's your answer.
-
----
-
-That's their thing.
-
-You didn't leave me with a thing.
-
-You didn't leave me with any way to even develop a thing.
-
-So there you go.
-
----
-
-There is no me and you.
