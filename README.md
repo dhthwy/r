@@ -1,5 +1,13 @@
 # r
 
+I'd love to do things. But only if I'm absolutely confident there's time.
+
+You can wait for when everyone else decides to go doesn't work for me.
+
+Undecided whether hard limit at 1 with no further options is fair.
+
+---
+
 as I said, I didn't have any issues with help, at least not initially.
 
 That's why I did it.
