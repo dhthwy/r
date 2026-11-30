@@ -1,5 +1,15 @@
 # r
 
+Structure is absolutely a requirement.
+
+I'm already mentally and emotionally fucked up.
+
+I am alone.
+
+I will be totally alone before long.
+
+---
+
 I'd love to do things. But only if I'm absolutely confident there's time.
 
 You can wait for when everyone else decides to go doesn't work for me.
