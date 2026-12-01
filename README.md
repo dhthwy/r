@@ -1,5 +1,17 @@
 # r
 
+Thing is, I don't even care if they're an asshole.
+
+They can be a kind asshole all day long.
+
+Long as it isn't fucking me up, costing me, and wasting my god damn time.
+
+I really don't give a damn.
+
+It used to be special to me. Now it's a shithole.
+
+---
+
 It wasn't walking away that did it. I understood.
 
 It was the team effort lack of concern for me before that.
