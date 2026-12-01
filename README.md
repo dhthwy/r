@@ -1,5 +1,15 @@
 # r
 
+Used to be able to solve complex problems- at least in software. Not anymore.
+
+With AI cutting jobs, that field is more precarious than ever.
+
+Honesty is the only thing I have. That's not gonna sit well with most employers.
+
+'Yeah. I worked alone for years. My old customers are gone. Don't have anyone anymore. I'm all alone. I don't talk much. Not used to interaction with people. But I'm the best!'
+
+---
+
 I didn't want to gamble on a formal education like a 20 year old who has time to recover from it. I simply didn't have enough to do that.
 
 That was years ago though. Pretty sure it is too late for that now. No way I'll be able to complete a degree as things are and will be.
