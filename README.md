@@ -6,6 +6,8 @@ Wind up working night shift at some crappy security job making 30k year. And the
 
 'From this day forth you shall stare into these screens looking for things that don't belong. Your brain can rot on our security monitors until our AI robots are built.'
 
+https://www.youtube.com/shorts/gmPWktV4zYM
+
 Used to be able to solve complex problems- at least in software. Not anymore.
 
 With AI cutting jobs, that field is more precarious than ever.
