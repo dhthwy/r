@@ -1,5 +1,7 @@
 # r
 
+Wind up working night shift at some crappy security job making 30k year.
+
 Used to be able to solve complex problems- at least in software. Not anymore.
 
 With AI cutting jobs, that field is more precarious than ever.
