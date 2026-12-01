@@ -10,21 +10,6 @@ Another long list potential but super risky ones that isn't shown.
 
 ```
 
-Physician	11–15 years	57–61
-Surgeon	13–16 years	59–62
-Dentist	8 years	54
-Veterinarian	8 years	54
-Lawyer	7 years	53
-Pharmacist	6–8 years	52–54
-Research scientist (PhD)	8–12 years	54–58
-University professor	9–13 years	55–59
-Physical therapist	7 years	53
-Architect	5–8 years	51–54
-
-
-
-
-
 1. Careers I'd realistically rule out
 Not because you're incapable of doing them, but because the investment, barriers to entry or remaining working years make them relatively poor choices.
 Career	Time from scratch	Age when qualified
