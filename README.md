@@ -1,5 +1,17 @@
 # r
 
+Some people might find this funny. I do not.
+
+Life is short and full of shit.
+
+The difference in so many cases on whether someone is able to pull thru is whether or not they have a support system.
+
+My parents lost their home while waiting for SS to approve disability when my father became too disabled to work. Sure I was working full time at the time but didn't have the money to cover a whole household and mortgage with my crap wage. I was too young and my p's made too many bad choices which left them with no savings to cover such events.
+
+https://www.linkedin.com/pulse/leaving-microsoft-jeremy-likness-ssync/
+
+---
+
 Structure is absolutely a requirement.
 
 I'm already mentally and emotionally fucked up.
