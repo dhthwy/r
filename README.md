@@ -1,6 +1,6 @@
 # r
 
-I didn't want to gamble on a formal education. I simply didn't have enough to do that.
+I didn't want to gamble on a formal education like a 20 year old who has time to recover from it. I simply didn't have enough to do that.
 
 That was years ago though. Pretty sure it is too late for that now. No way I'll be able to complete a degree as things are and will be.
 
