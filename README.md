@@ -1,5 +1,56 @@
 # r
 
+I didn't want to gamble on a formal education. I simply didn't have enough to do that.
+
+That was years ago though. Pretty sure it is too late for that now. No way I'll be able to complete a degree as things are and will be.
+
+I agree with AI that these fields are basically impossible.
+
+Another long list potential but super risky ones that isn't shown.
+
+```
+
+Physician	11–15 years	57–61
+Surgeon	13–16 years	59–62
+Dentist	8 years	54
+Veterinarian	8 years	54
+Lawyer	7 years	53
+Pharmacist	6–8 years	52–54
+Research scientist (PhD)	8–12 years	54–58
+University professor	9–13 years	55–59
+Physical therapist	7 years	53
+Architect	5–8 years	51–54
+
+
+
+
+
+1. Careers I'd realistically rule out
+Not because you're incapable of doing them, but because the investment, barriers to entry or remaining working years make them relatively poor choices.
+Career	Time from scratch	Age when qualified
+Physician	11–15 years	57–61
+Surgeon	13–16 years	59–62
+Dentist	8 years	54
+Veterinarian	8 years	54
+Lawyer	7 years	53
+Pharmacist	6–8 years	52–54
+Research scientist (PhD)	8–12 years	54–58
+University professor	9–13 years	55–59
+Physical therapist	7 years	53
+Architect	5–8 years	51–54
+
+I'd also largely rule out starting from scratch in these fields:
+- Military and certain federal law enforcement positions: Formal age restrictions apply.
+- Commercial airline pilot: Expensive training, medical requirements, experience requirements and mandatory airline retirement at 65.
+- Investment banking: Extremely competitive entry-level recruitment.
+- Professional firefighting: Physical demands and potential departmental age restrictions.
+- Heavy construction and roofing: Questionable physical sustainability as you get older.
+
+```
+
+
+---
+
 Some people might find this funny. I do not.
 
 Life is short and full of shit.
