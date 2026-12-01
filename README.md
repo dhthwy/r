@@ -1,5 +1,7 @@
 # r
 
+2 more years down the drain for nothing. I'm confident it would've been settled had I been given a priority. I didn't have those 2 years to waste.
+
 Wind up working night shift at some crappy security job making 30k year. And there is a great chance I won't get the time off I need. Getting late to be burning bridges. That's why I wanted to settle things BEFORE HAND.
 
 Used to be able to solve complex problems- at least in software. Not anymore.
