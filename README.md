@@ -1,12 +1,34 @@
 # r
 
-https://www.youtube.com/shorts/ENF_DXBWkmc
+It wasn't walking away that did it. I understood.
 
-There you go. Brake job for a Merc by dealer is $9300. Independent shop cost: $4500.
+It was the team effort lack of concern for me before that.
 
-Brakes last how long? 30k - 60k miles.
+Cause if you had put a little effort into me instead of everyone else earlier on, I'm sure it would've been ok.
 
-Why do people Uber in bmw and mercs? I am sure I don't know.
+That wasn't kind.
+
+ No doubt they talked all about it. Aw, what a poor boy. Aw.
+
+Then you as a team leave me in the dark despite the fact that I provided all the info.
+
+Then you personally left me in the dark when it was already super late.
+
+What was I supposed to think then?
+
+I was completely invalidated.
+
+That's the reason I didn't want everyone else in that circle.
+
+Insider trading of course yields that kind of experience.
+
+My prior concerns and worries were materialized and validated.
+
+If I am even able to get up- it's still just a maybe because of all the bad things happening around me. It's not like it used to be.
+
+Then sure, same as before.
+
+But these 'kind' insider traders really should be saving it for something else.
 
 ---
 
