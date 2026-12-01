@@ -1,6 +1,6 @@
 # r
 
-Wind up working night shift at some crappy security job making 30k year.
+Wind up working night shift at some crappy security job making 30k year. And there is a great chance I won't get the time off I need. Getting late to be burning bridges. That's why I wanted to settle things BEFORE HAND.
 
 Used to be able to solve complex problems- at least in software. Not anymore.
 
