@@ -1,5 +1,15 @@
 # r
 
+https://www.youtube.com/shorts/ENF_DXBWkmc
+
+There you go. Brake job for a Merc by dealer is $9300. Independent shop cost: $4500.
+
+Brakes last how long? 30k - 60k miles.
+
+Why do people Uber in bmw and mercs? I am sure I don't know.
+
+---
+
 2 more years down the drain for nothing. I'm confident it would've been settled had I been given a priority. I didn't have those 2 years to waste.
 
 Wind up working night shift at some crappy security job making 30k year. And there is a great chance I won't get the time off I need. Getting late to be burning bridges. That's why I wanted to settle things BEFORE HAND.
