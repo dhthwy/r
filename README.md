@@ -6,6 +6,8 @@ My old dentist used to love making me talk with her instruments in my mouth wide
 
 They gave me a clean bill of health.
 
+But that was 2 years ago... and I'm not the same person as I was.
+
 For at least a year I haven't been taking care of my mouth like I used to.
 
 Pretty gross. Going without flossing or brushing for days giving myself gingivitis.
