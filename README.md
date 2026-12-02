@@ -1,5 +1,23 @@
 # r
 
+They could've easily made things simple.
+
+They certainly had the power.
+
+A few minute's of kindness as a verb easily could've resolved years of turmoil.
+
+It's mind boggling.
+
+I believe it's ego, arrogance, and self-interest.
+
+Conditional generosity can lick a gas station toilet.
+
+You know who teaches people to act that way? Woman.
+
+Then they get served their very own medicine!
+
+---
+
 Thing is, I don't even care if they're an asshole.
 
 They can be a kind asshole all day long.
