@@ -16,7 +16,7 @@ When I said I was messed up, I wasn't joking. I'd even go weeks without a bath.
 
 I'm not looking forward to going back.
 
-Hopefully no perm damage but that also assumes I stick to consistently keeping my mouth clean :D
+Hopefully no perm damage but that also assumes I stick to consistently keeping my mouth clean like I used to :D
 
 TMI.
 
