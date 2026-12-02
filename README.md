@@ -24,6 +24,8 @@ Ya.
 
 I share the gross stuffs.
 
+When hope dies.. brain rots and dies..body rots and dies.
+
 ---
 
 https://soundcloud.com/mason-green-626840076/chad-wild-clay-roofie-in-my-drink-parody-of-beauty-and-the-beat-by-justin-beiber
