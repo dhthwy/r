@@ -1,5 +1,23 @@
 # r
 
+I felt challenged into talking all that trash I talked.
+
+It was like they wanted me to do it. Everyone.
+
+Tho I felt quite dirty to say some of the things I did.
+
+It was like being back in kindnergarten where kids are laughing with their tongues sticking out at you egging you on.
+
+Honorable? Gentlemen? went down the toilet.
+
+Still wondering out how that was accomplished and how the fuck that was supposed to help achieve goals.
+
+If something needs done. You get it done. No games.
+
+Life is hard enough as it is. Not everyone is out to make enemies.
+
+---
+
 They could've easily made things simple.
 
 They certainly had the power.
