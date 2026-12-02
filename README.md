@@ -31,7 +31,7 @@ Ya.
 
 I share the gross stuffs.
 
-I don't really give a shit. The dead or dying don't care about these little things.
+I don't really give a shit who knows. The dead or dying don't care about these little things.
 
 When hope dies.. brain rots and dies..body rots and dies.
 
