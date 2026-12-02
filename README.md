@@ -1,5 +1,6 @@
 # r
 
+
 My old dentist used to love making me talk with her instruments in my mouth wide open during exams.
 
 'So what do you think about bacon flavored floss?'
@@ -17,6 +18,12 @@ When I said I was messed up, I wasn't joking. I'd even go weeks without a bath.
 I'm not looking forward to going back.
 
 Hopefully no perm damage but that also assumes I stick to consistently keeping my mouth clean like I used to :D
+
+I gave up hope finding someone who'd actually give a shit about these things.
+
+I used to care for myself... there was a time.
+
+Maybe I will again.
 
 TMI.
 
