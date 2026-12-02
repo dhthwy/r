@@ -12,7 +12,7 @@ I believe it's ego, arrogance, and self-interest.
 
 Conditional generosity can lick a gas station toilet.
 
-You know who teaches people to act that way? Woman.
+You know who teaches people to act that way? Women.
 
 Then they get served their very own medicine!
 
