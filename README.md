@@ -14,6 +14,8 @@ Still wondering out how that was accomplished and how the fuck that was supposed
 
 If something needs done. You get it done. No games. No accidents. No excuses. That's kiddie shit.
 
+We don't make promises we don't intend to keep either. No games. No accidents. No excuses. Same kiddie shit.
+
 Life is hard enough as it is. Not everyone is out to make enemies.
 
 ---
