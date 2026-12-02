@@ -1,5 +1,29 @@
 # r
 
+My old dentist used to love making me talk with her instruments in my mouth wide open during exams.
+
+'So what do you think about bacon flavored floss?'
+
+They gave me a clean bill of health.
+
+For at least a year I haven't been taking care of my mouth like I used to.
+
+Pretty gross. Going without flossing or brushing for days giving myself gingivitis.
+
+When I said I was messed up, I wasn't joking. I'd even go weeks without a bath.
+
+I'm not looking forward to going back.
+
+Hopefully no perm damage but that also assumes I stick to consistently keeping my mouth clean :D
+
+TMI.
+
+Ya.
+
+I share the gross stuffs.
+
+---
+
 https://soundcloud.com/mason-green-626840076/chad-wild-clay-roofie-in-my-drink-parody-of-beauty-and-the-beat-by-justin-beiber
 
 ```
