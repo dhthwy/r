@@ -12,7 +12,7 @@ Honorable? Gentlemen? went down the toilet.
 
 Still wondering out how that was accomplished and how the fuck that was supposed to help achieve goals.
 
-If something needs done. You get it done. No games.
+If something needs done. You get it done. No games. No accidents. No excuses. That's kiddie shit.
 
 Life is hard enough as it is. Not everyone is out to make enemies.
 
