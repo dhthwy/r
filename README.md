@@ -1,5 +1,15 @@
 # r
 
+I'm sure you'll be fine with them.
+
+You've never did any good for me anyway.. nor did I ever have the opportunity to do any good for you.
+
+But you did good for them and they did good for you.
+
+That's all that matters in your case.
+
+---
+
 https://rutube.ru/video/68599eae790f124cad88c2ddfa9b2a4c/
 
 Might have to get me a Ford Transit. Build me a home-on-wheels.
