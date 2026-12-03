@@ -1,5 +1,7 @@
 # r
 
+You should feel blessed every single day that I'm able to refrain from talking about the sort of asshole that you are.
+
 <img width="674" height="733" alt="Screenshot_20261203_180757" src="https://github.com/user-attachments/assets/90643c5c-83a7-4c5b-b689-fe6ac9e5d7ca" />
 
 
