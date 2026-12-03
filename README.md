@@ -1,10 +1,26 @@
 # r
 
+Best to be honest about things.
+
+Doesn't do any good to delude yourself.
+
+That isn't pessimism. It's realism.
+
+Can't guard against illness, death, and disaster when you refuse to see things as they are and where they're headed.
+
+---
+
 "The VA works with local organizations to help veterans find housing. I’ve been reaching out to those organizations and working through their requirements. In my case, even after making those calls, I’m still sleeping in my car."
 
 That was my experience too, although not the VA.
 
-That's how I know I'm on my own when it comes to that.
+That's how I know I'm on my own when it comes to that. Plus that guy is a Harvard grad. LOL.
+
+'Yeah I went to college.
+
+They took all my money.
+
+I'm homeless when I'm not in school. After I graduate, I get to be homeless all the time too!'
 
 ---
 
