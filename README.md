@@ -10,9 +10,17 @@ I had to be around a lot to put out fires and keep things from falling completel
 
 So I said ok. I need to make enough money to support myself on my own, but where do I go for that?
 
+My small business was fading and never made enough to fully support me anyway.
+
 Tried applying locally. No one wanted me.
 
 I'm just unwell. Been unwell for too long.
+
+By myself for too long.
+
+I'd probably called a junkie if I tried to do what that guy did.
+
+'Mcdonalds is hiring... still be living in your car tho. Sorry.'
 
 ---
 
