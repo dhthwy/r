@@ -1,5 +1,17 @@
 # r
 
+I don't recall speaking of homelessness all the time years ago.
+
+I had some time before it got too bad.
+
+I let my mental health rot instead of handling problems that kept getting worse.
+
+Everyone just ignored me and took for me for nothing.
+
+Otherwise I might be optimistic about something.
+
+---
+
 Best to be honest about things.
 
 Doesn't do any good to delude yourself.
