@@ -1,5 +1,11 @@
 # r
 
+Maybe it's something I just need to do. Just go live in my trashy car.
+
+The # of hours I spent researching that idea. Still don't know jack.
+
+---
+
 I don't even know how people live in their cars.
 
 ask AI and it says 'Well, insurance is the biggest problem. You'll need to call and see what they can do. IF they will continue coverage.'
