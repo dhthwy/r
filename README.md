@@ -1,5 +1,21 @@
 # r
 
+As I mentioned, I felt that pressure to either go to school or something years ago after I started feeling better.
+
+Just before covid hit. Nearly took the plunge.
+
+Didn't feel comfortable gambling on an education with precarious housing and support.
+
+I had to be around a lot to put out fires and keep things from falling completely apart.
+
+So I said ok. I need to make enough money to support myself on my own, but where do I go for that?
+
+Tried applying locally. No one wanted me.
+
+I'm just unwell. Been unwell for too long.
+
+---
+
 https://lnkd.in/p/eMThbirj
 
 things like that pop up all over the time.
