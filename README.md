@@ -4,6 +4,8 @@
 
 Wish my uncle were still around. He would've helped me get thru this.
 
+You're too cruel for me. By design.
+
 ---
 
 I don't recall speaking of homelessness all the time years ago.
