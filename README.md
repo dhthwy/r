@@ -1,5 +1,13 @@
 # r
 
+"The VA works with local organizations to help veterans find housing. I’ve been reaching out to those organizations and working through their requirements. In my case, even after making those calls, I’m still sleeping in my car."
+
+That was my experience too, although not the VA.
+
+That's how I know I'm on my own when it comes to that.
+
+---
+
 I'm sure you'll be fine with them.
 
 You've never did any good for me anyway.. nor did I ever have the opportunity to do any good for you.
