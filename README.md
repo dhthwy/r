@@ -1,5 +1,11 @@
 # r
 
+Might have to get me a Ford Transit. Build me a home-on-wheels.
+
+I'd rather make car payments than rent payments.
+
+---
+
 Maybe it's something I just need to do. Just go live in my trashy car.
 
 The # of hours I spent researching that idea. Still don't know jack.
