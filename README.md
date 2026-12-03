@@ -1,5 +1,8 @@
 # r
 
+<img width="674" height="733" alt="Screenshot_20261203_180757" src="https://github.com/user-attachments/assets/90643c5c-83a7-4c5b-b689-fe6ac9e5d7ca" />
+
+
 <img width="538" height="364" alt="Screenshot_20261203_172015" src="https://github.com/user-attachments/assets/f5e1ec35-f2c5-4c35-b142-e411c1a18b78" />
 
 Wish my uncle were still around. He would've helped me get thru this.
