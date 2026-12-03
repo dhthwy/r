@@ -1,5 +1,11 @@
 # r
 
+<img width="538" height="364" alt="Screenshot_20261203_172015" src="https://github.com/user-attachments/assets/f5e1ec35-f2c5-4c35-b142-e411c1a18b78" />
+
+Wish my uncle were still around. He would've helped me get thru this.
+
+---
+
 I don't recall speaking of homelessness all the time years ago.
 
 I had some time before it got too bad.
