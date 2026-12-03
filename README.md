@@ -1,5 +1,15 @@
 # r
 
+https://lnkd.in/p/eMThbirj
+
+things like that pop up all over the time.
+
+all highly qualified people.
+
+If that's happening to them what the fuck chance do I have?
+
+---
+
 I understand some things.
 
 I just can't guarantee I'll be ok.
