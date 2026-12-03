@@ -20,7 +20,11 @@ That's how I know I'm on my own when it comes to that. Plus that guy is a Harvar
 
 They took all my money.
 
-I'm homeless when I'm not in school. After I graduate, I get to be homeless all the time too!'
+I'm homeless when I'm not in school. After I graduate, I get to be homeless all the time too!
+
+When I get a job offer, I can finally afford shelter... at least for a little while.'
+
+That's the USA way.
 
 ---
 
