@@ -1,5 +1,17 @@
 # r
 
+*USUALLY* I wouldn't want anyone else to suffer what I've been and going thru.
+
+So I try to keep calm for that reason.
+
+That's the only reason.
+
+Not because I think there was anything in it for me.
+
+It was made clear years ago how people decided to regard me.
+
+---
+
 You should feel blessed every single day that I'm able to refrain from talking about the sort of asshole that you are.
 
 <img width="674" height="733" alt="Screenshot_20261203_180757" src="https://github.com/user-attachments/assets/90643c5c-83a7-4c5b-b689-fe6ac9e5d7ca" />
