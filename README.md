@@ -8,6 +8,8 @@ all highly qualified people.
 
 If that's happening to them what the fuck chance do I have?
 
+and that's what happens when you're alone.
+
 ---
 
 I understand some things.
