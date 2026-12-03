@@ -1,5 +1,13 @@
 # r
 
+I don't even know how people live in their cars.
+
+ask AI and it says 'Well, insurance is the biggest problem. You'll need to call and see what they can do. IF they will continue coverage.'
+
+So 'No.' = screwed for someone in that situation.
+
+---
+
 As I mentioned, I felt that pressure to either go to school or something years ago after I started feeling better.
 
 Just before covid hit. Nearly took the plunge.
