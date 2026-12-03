@@ -4,7 +4,7 @@ As I mentioned, I felt that pressure to either go to school or something years a
 
 Just before covid hit. Nearly took the plunge.
 
-Didn't feel comfortable gambling on an education with precarious housing and support.
+Didn't feel comfortable gambling my savings on an education with precarious housing and support.
 
 I had to be around a lot to put out fires and keep things from falling completely apart.
 
