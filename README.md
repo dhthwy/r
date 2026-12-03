@@ -10,6 +10,10 @@ Not because I think there was anything in it for me.
 
 It was made clear years ago how people decided to regard me.
 
+That very same regard has been the practice ever since.
+
+Way to go, asshole.
+
 ---
 
 You should feel blessed every single day that I'm able to refrain from talking about the sort of asshole that you are.
