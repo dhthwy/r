@@ -1,5 +1,13 @@
 # r
 
+My mental health is absolutely critical though.
+
+Can't be alone for 2 decades and expect healthy mind.
+
+People will see that I'm fucked up in the head. I am not normal.
+
+---
+
 With my luck. I attend local community college for health care training and wind up having to abandon it due to issues at home.
 
 That is how things have been for me.
