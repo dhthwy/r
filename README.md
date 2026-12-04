@@ -10,7 +10,7 @@ Things like remote tech support.
 
 On the other hand, there's far more data centers.
 
-And do need techs for that.
+And do need on-site techs for that.
 
 I suppose AI data centers would be the first to employ robo techs.
 
