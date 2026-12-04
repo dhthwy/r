@@ -2,7 +2,7 @@
 
 I spent a LOT Of time studying for certs.
 
-It takes a few months.
+It takes a few months. I had a hard time retaining.
 
 Thing is, I'm fairly certain AI replaced many of these jobs.
 
