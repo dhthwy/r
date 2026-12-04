@@ -1,5 +1,13 @@
 # r
 
+I'm not really a hater.
+
+But I can't fool around.
+
+Should've been buttoned up years ago. And they should've understood that instead of playing the me vs them card.
+
+---
+
 My mental health is absolutely critical though.
 
 Can't be alone for 2 decades and expect healthy mind.
