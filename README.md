@@ -1,5 +1,51 @@
 # r
 
+AI agrees with what I'm seeing.
+
+```
+3. Is the CCNA still worth obtaining?
+I think so, particularly given your existing technical background. I wouldn't abandon IT entirely.
+
+The employment projections do, however, illustrate your concerns about job security.
+Projected employment growth, 2025–2035
+
+Hearing aid specialists
+
++19%
+
+
+Medical equipment repairers
+
++13%
+
+
+Medical records specialists
+
++7.8%
+
+
+Licensed practical nurses
+
++3%
+
+
+Network support specialists
+
++1%
+
+
+Computer user support specialists
+
+-3%
+
+
+Network and systems administrators
+
+-4%
+```
+
+---
+
 CCNA is probably most applicable and valuable entry cert to support the growth from AI on the physical side.
 
 I should've spent all of my focus on that one.
