@@ -12,7 +12,7 @@ He was always terrible with money too.
 
 But he was pretty handy.
 
-Somehow he managed to buy a new house and marry in his 60s.
+Somehow he managed to buy a new house and marry in his 60s. Of course this was long before housing prices skyrocketed.
 
 And he worked as a CNA.
 
