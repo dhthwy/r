@@ -1,5 +1,9 @@
 # r
 
+Good for you. Next year you can expect the same as this year 26.
+
+---
+
 *USUALLY* I wouldn't want anyone else to suffer what I've been and going thru.
 
 So I try to keep calm for that reason.
