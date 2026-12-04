@@ -1,5 +1,17 @@
 # r
 
+I'd work for free too.
+
+I get valuable experience in return.
+
+But that's against the law.
+
+I already essentially did that as an auto tech.
+
+They couldn't believe their eyes when I fixed a mustang.
+
+---
+
 You know how terrible the job market is.
 
 Leaders will make it sound great- but people know the truth.
