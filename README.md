@@ -1,5 +1,19 @@
 # r
 
+With my luck. I attend local community college for health care training and wind up having to abandon it due to issues at home.
+
+That is how things have been for me.
+
+I've always subscribed to 'Aid or at least let someone help themselves and then they will be in the position to return the favor.'
+
+That's what family and real friends are for.
+
+I've never had much of either. My mom tried but my parents never really gave a damn about how their decisions affect me since I was a child.
+
+No one else cares- they would be fine watching you die on the streets.
+
+---
+
 AI agrees with what I'm seeing.
 
 ```
