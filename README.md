@@ -16,6 +16,8 @@ Somehow he managed to buy a new house and marry in his 60s. Of course this was l
 
 And he worked as a CNA. And so did his wife.
 
+That's like 60k/yr for the both of them.
+
 ---
 
 I spent a LOT Of time studying for certs.
