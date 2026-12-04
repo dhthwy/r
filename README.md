@@ -12,6 +12,8 @@ I've never had much of either. My mom tried but my parents never really gave a d
 
 That's why I don't like committing to things unless I know I can handle everything on my own with no help whatsoever.
 
+I've been forced to abandon things in the past because I had to take care of others' problems.
+
 No one else cares- they would be fine watching you die on the streets.
 
 ---
