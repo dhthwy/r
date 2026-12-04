@@ -14,9 +14,13 @@ But knowledge only gets you so far.
 
 SO I don't bother spending $100s to $1000s on some stupid certs that I'm likely to fail a test on and probably come with an expiration date.
 
-My uncle worked a car dealer. Was recruited by a computer tech. They paid for him to go to school.
+My uncle worked a car dealer. Was referred by a computer tech when they came out to do a repair job.
+
+That company paid for him to go to school.
 
 They just don't do that anymore.
+
+He made decent money for 10-15 years until the cloud tookover and killed most of the jobs.
 
 ---
 
