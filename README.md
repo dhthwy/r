@@ -10,6 +10,12 @@ I already essentially did that as an auto tech.
 
 They couldn't believe their eyes when I fixed a mustang.
 
+Gonna work with your hands you need to look rugged.
+
+My hands used to be riddled with calluses.
+
+Now they're smooth.
+
 ---
 
 You know how terrible the job market is.
