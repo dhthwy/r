@@ -1,6 +1,6 @@
 # r
 
-CCNA is probably most applicable and valuable entry cert to support the growth from AI.
+CCNA is probably most applicable and valuable entry cert to support the growth from AI on the physical side.
 
 I should've spent all of my focus on that one.
 
