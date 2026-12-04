@@ -10,6 +10,8 @@ That's what family and real friends are for.
 
 I've never had much of either. My mom tried but my parents never really gave a damn about how their decisions affect me since I was a child.
 
+That's why I don't like committing to things unless I know I can handle everything on my own with no help whatsoever.
+
 No one else cares- they would be fine watching you die on the streets.
 
 ---
