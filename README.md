@@ -1,85 +1,22 @@
 # r
 
-Good for you. Next year you can expect the same as this year 26.
+You know how terrible the job market is.
 
----
+Leaders will make it sound great- but people know the truth.
 
-*USUALLY* I wouldn't want anyone else to suffer what I've been and going thru.
+Your mental health had better be grade A.
 
-So I try to keep calm for that reason.
+Problem for me is that I can't retain anything I try to learn.
 
-That's the only reason.
+My mental age and health is too poor to retain knowledge. Chronic stress will do that.
 
-Not because I think there was anything in it for me.
+But knowledge only gets you so far.
 
-It was made clear years ago how people decided to regard me.
+SO I don't bother spending $100s to $1000s on some stupid certs that I'm likely to fail a test on and probably come with an expiration date.
 
-That very same regard has been the practice ever since.
+My uncle worked a car dealer. Was recruited by a computer tech. They paid for him to go to school.
 
-Way to go, asshole.
-
----
-
-You should feel blessed every single day that I'm able to refrain from talking about the sort of asshole that you are.
-
-<img width="674" height="733" alt="Screenshot_20261203_180757" src="https://github.com/user-attachments/assets/90643c5c-83a7-4c5b-b689-fe6ac9e5d7ca" />
-
-
-<img width="538" height="364" alt="Screenshot_20261203_172015" src="https://github.com/user-attachments/assets/f5e1ec35-f2c5-4c35-b142-e411c1a18b78" />
-
-Wish my uncle were still around. He would've helped me get thru this.
-
-You're too cruel for me. By design.
-
----
-
-I don't recall speaking of homelessness all the time years ago.
-
-I had some time before it got too bad.
-
-I let my mental health rot instead of handling problems that kept getting worse.
-
-Everyone just ignored me and took for me for nothing.
-
-Otherwise I might be optimistic about something.
-
----
-
-Best to be honest about things.
-
-Doesn't do any good to delude yourself.
-
-That isn't pessimism. It's realism.
-
-Can't guard against illness, death, and disaster when you refuse to see things as they are and where they're headed.
-
----
-
-"The VA works with local organizations to help veterans find housing. I’ve been reaching out to those organizations and working through their requirements. In my case, even after making those calls, I’m still sleeping in my car."
-
-That was my experience too, although not the VA.
-
-That's how I know I'm on my own when it comes to that. Plus that guy is a Harvard grad. LOL.
-
-'Yeah I went to college.
-
-They took all my money.
-
-I'm homeless when I'm not in school. After I graduate, I get to be homeless all the time too!
-
-When I get a job offer, I can finally afford shelter... at least for a little while.'
-
-That's the USA way.
-
----
-
-I'm sure you'll be fine with them.
-
-You've never did any good for me anyway.. nor did I ever have the opportunity to do any good for you.
-
-But you did good for them and they did good for you.
-
-That's all that matters in your case.
+They just don't do that anymore.
 
 ---
 
