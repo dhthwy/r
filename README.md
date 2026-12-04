@@ -1,5 +1,21 @@
 # r
 
+I spent a LOT Of time studying for certs.
+
+It takes a few months.
+
+Thing is, I'm fairly certain AI replaced many of these jobs.
+
+Things like remote tech support.
+
+On the other hand, there's far more data centers.
+
+And do need techs for that.
+
+I suppose AI data centers would be the first to employ robo techs.
+
+---
+
 I'd work for free too.
 
 I get valuable experience in return.
