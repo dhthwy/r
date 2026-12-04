@@ -1,5 +1,23 @@
 # r
 
+CCNA is probably most applicable and valuable entry cert to support the growth from AI.
+
+I should've spent all of my focus on that one.
+
+But health care probably has the best job security.
+
+I mentioned my uncle because he left his wife in his late 40s/ early 50s.
+
+He was always terrible with money too.
+
+But he was pretty handy.
+
+Somehow he managed to buy a new house and marry in his 60s.
+
+And he worked as a CNA.
+
+---
+
 I spent a LOT Of time studying for certs.
 
 It takes a few months. I had a hard time retaining.
