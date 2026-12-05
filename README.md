@@ -3,7 +3,7 @@
 
 https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html
 
-According to the data, 100s of thousands people died as a result of those abrupt cuts. Most of them were children. Had there been a gradual transition, it likely could've turned out differently.
+According to the data, 100s of thousands people died as a result of those abrupt cuts. Most of them were children. Had there been a gradual transition, it likely would've turned out differently.
 
 Every living human being should have a duty to respect life- same as any doctor or healthcare worker. The oath health care workers take should be standard for everyone.
 
