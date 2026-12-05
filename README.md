@@ -1,5 +1,14 @@
 # r
 
+Fort execution today? They said Sunday but might be executed on Saturday. 
+
+If they don't it today on Sat then it must be sun or else it might get cancelled.
+
+Gotta have more than one day to account for problems for these types of things.
+
+But does it really matter the day? Not really. The execution will happen today or tomorrow.
+
+---
 
 https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html
 
