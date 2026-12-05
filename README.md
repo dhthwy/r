@@ -1,5 +1,15 @@
 # r
 
+You're supposed to have a great time while you're alive - not shooting people up.
+
+I understand there is quite a list of volunteer shooters.
+
+They'll be ready today but if it delays into the week?
+
+Especially without proper and direct reason. People get unhappy.
+
+---
+
 Fort execution today? They said Sunday but might be executed on Saturday. 
 
 If they don't it today on Sat then it must be sun or else it might get cancelled.
