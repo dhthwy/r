@@ -1,5 +1,11 @@
 # r
 
+https://www.youtube.com/shorts/D9se-24alRk
+
+Im gonna have to wear one of those.
+
+---
+
 You're supposed to have a great time while you're alive - not shooting people up.
 
 I understand there is quite a list of volunteer shooters.
