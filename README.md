@@ -8,6 +8,8 @@ Gotta have more than one day to account for problems for these types of things.
 
 But does it really matter the day? Not really. The execution will happen today or tomorrow.
 
+If they can keep their meat sticks out of his salad there won't be any delays.
+
 ---
 
 https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html
