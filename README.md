@@ -1,5 +1,17 @@
 # r
 
+https://www.joesnewbalanceoutlet.com/pd/997h/CM997HV1-25848.html?dwvar_CM997HV1-25848_style=CM997HCA
+
+https://www.reddit.com/r/frugalmalefashion/comments/1y81ka1/joes_new_balance_outlet_new_balance_997h
+
+bunch of new balance on sale 50% off. Not just the 997h.
+
+They aren't the best ones of course.
+
+But $40 shipped.
+
+---
+
 I'm not really a hater.
 
 But I can't fool around.
