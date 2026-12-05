@@ -8,6 +8,8 @@ They'll be ready today but if it delays into the week?
 
 Especially without proper and direct reason. People get unhappy.
 
+Getting it from the news? People get pissed.
+
 ---
 
 Fort execution today? They said Sunday but might be executed on Saturday. 
