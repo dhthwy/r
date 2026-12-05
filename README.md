@@ -1,5 +1,20 @@
 # r
 
+
+https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html
+
+According to the data, 100s of thousands people died as a result of those abrupt cuts. Most of them were children. Had there been a gradual transition, it likely could've turned out differently.
+
+Every living human being should have a duty to respect life- same as any doctor or healthcare worker. The oath health care workers take should be standard for everyone.
+
+
+Elon is definitely not like this guy.
+
+<img width="640" height="640" alt="young-warren-buffett-1" src="https://github.com/user-attachments/assets/091b50d4-3382-4a33-a6e0-9a8ddf9d689d" />
+
+
+---
+
 https://www.joesnewbalanceoutlet.com/pd/997h/CM997HV1-25848.html?dwvar_CM997HV1-25848_style=CM997HCA
 
 https://www.reddit.com/r/frugalmalefashion/comments/1y81ka1/joes_new_balance_outlet_new_balance_997h
