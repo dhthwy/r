@@ -18,7 +18,7 @@ But these people are typically much younger. No one wants to hang with an old pe
 
 YOu are fully aware of this too, which makes it even worse.
 
-Super hard to be nice to people like you who do not respect life.
+Super hard to be nice to people like you who do not respect other life.
 
 ---
 
