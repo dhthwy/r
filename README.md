@@ -1,5 +1,9 @@
 # r
 
+At least you don't have to personally apply medication to your mom's groin.
+
+---
+
 https://www.youtube.com/shorts/D9se-24alRk
 
 Im gonna have to wear one of those.
