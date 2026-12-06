@@ -10,6 +10,8 @@ That has to be remembered because it's those actions that tells the true story.
 
 And most importantly, not one single positive act since.
 
+Obviously was not for me.
+
 I've been trying to meet people tho.
 
 Someone made a post looking for a friend. So I replied.
