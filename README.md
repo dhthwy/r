@@ -18,6 +18,10 @@ But these people are typically much younger. No one wants to hang with an old pe
 
 YOu are fully aware of this too, which makes it even worse.
 
+Super hard to be nice to people like you who do not respect life.
+
+---
+
 
 ```
 “Friendship is everything. Friendship is more than talent. It is more than the government. It is almost the equal of family.”
