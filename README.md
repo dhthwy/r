@@ -1,5 +1,27 @@
 # r
 
+In the meantime, I'll continue to bleed on local strangers.
+
+'This is what some bitch did to me.
+
+This is how much I lost.
+
+This is how much time I lost.
+
+This is what I got back.
+
+I need some help after all that.
+
+Any takers?'
+
+Funny. Not funny.
+
+Frankly I don't even care if they're fat.
+
+People get out of long prison sentences and do better than me. lol.
+
+---
+
 Still a hm if there's nothing else to do. If there's things to burn.
 
 Cause I remember when I saw people twice on two separate days at the same place. And all I got was stoodup and mocked.
