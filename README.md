@@ -8,6 +8,10 @@ The reply: 'ya, they go fast!'
 
 Don't know how much it pays but I do know that a 30k/yr job around here is like hitting the lottery.
 
+The professionals with advanced degrees may make more but still  make way less.
+
+I saw a pharmacist out buying rags one time. Probably just barely getting by. Of course. This is the dirty south.
+
 Makes perfect why people go for their CNA in spite of the pay sucking.
 
 I'm remembering now when I was out applying pre-covid why I said fuck it.
