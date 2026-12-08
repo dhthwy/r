@@ -1,5 +1,25 @@
 # r
 
+So just like her.
+
+There's only one logical choice: relocate, abandon.
+
+If things don't work out... the streets it shall be.
+
+I can't fix the problems other people created for themselves.
+
+The system is designed to protect bad people.
+
+So I can't do anything about it without ruining myself.
+
+Now imagine if I played tricks on that young female.
+
+Maybe if I did that she wouldn't be where she is today.
+
+And the south africa streets are far worse.
+
+---
+
 And no. I never asked anyone for money.
 
 But there was no offer available for 'How can I help you get back on your feet?'
