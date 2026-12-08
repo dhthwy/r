@@ -1,5 +1,9 @@
 # r
 
+https://www.youtube.com/shorts/BwqkUicyHtQ
+
+---
+
 In the meantime, I'll continue to bleed on local strangers.
 
 'This is what some bitch did to me.
@@ -19,38 +23,6 @@ Funny. Not funny.
 Frankly I don't even care if they're fat.
 
 People get out of long prison sentences and do better than me. lol.
-
----
-
-Still a hm if there's nothing else to do. If there's things to burn.
-
-Cause I remember when I saw people twice on two separate days at the same place. And all I got was stoodup and mocked.
-
-That doesn't even include the similar incident just before.
-
-Old memories now. But nothing changed.
-
-That has to be remembered because it's those actions that tells the true story.
-
-And most importantly, not one single positive act since.
-
-Obviously was not for me.
-
-It doesn't make sense to bother with people who cost you lots only to spend time with everyone else instead all the while saying 'takeda takeda takeda.'
-
-So it's always gonna be 'if I feel like wasting lots to be harmed.'
-
-I've been trying to meet people tho.
-
-Someone made a post looking for a friend. So I replied.
-
-But these people are typically much younger. No one wants to hang with an old person with f'd up mental health.
-
-YOu are fully aware of this too, which makes it even worse.
-
-Super hard to be nice to people like you who do not respect other life.
-
----
 
 
 ```
