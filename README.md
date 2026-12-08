@@ -8,7 +8,7 @@ Just trash talk, unstable housing, living with my brother's drug use.
 
 Either live with that or be sick on the streets.
 
-Was already deep in the hole.
+Was already deep in the hole after I felt better.
 
 I just got way way deeper post-covid.
 
