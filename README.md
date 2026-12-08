@@ -1,5 +1,25 @@
 # r
 
+Funny, I was just reading a complaint from someone trying to nab an amazon warehouse job.
+
+'There were several postings up just 5 minutes ago! Now they're gone?!?'
+
+The reply: 'ya, they go fast!'
+
+Don't know how much it pays but I do know that a 30k/yr job around here is like hitting the lottery.
+
+Makes perfect why people go for their CNA in spite of the pay sucking.
+
+I'm remembering now when I was out applying pre-covid why I said fuck it.
+
+No one was hiring.
+
+Then you put me in a very dark place just before things got really bad at home.
+
+It's wonderful.
+
+---
+
 <img width="267" height="150" alt="Screenshot 2026-12-07 201111" src="https://github.com/user-attachments/assets/3950b1b8-d612-4a4c-b411-5913265d677d" />
 
 See, now that's a friend. I can count on them.
