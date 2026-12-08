@@ -1,5 +1,21 @@
 # r
 
+I can't speak, spell or write anymore.
+
+I am sure I can go work for a chicken plant separating chickens on some assembly line.
+
+Stand on my feet all day wearing out my hands..all for less than 2k a month.
+
+Maybe some mexicans will give me a floor to sleep on.
+
+The goodyear tire plant is closing down. A neighbor used to work there.
+
+Guess they moved outta state after finding out they're about to lose their job.
+
+It was still a low paying job, but it was at least full time which is something super hard to find.
+
+---
+
 I'm sure her relatives were teaching her a lesson.
 
 She was very nice.
