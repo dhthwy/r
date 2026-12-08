@@ -8,7 +8,9 @@ But too much so.
 
 They were teaching her it's life and death out there. Especially in SA with their 50% unemployment rate.
 
-Although it isn't all that much better here. 
+Although it isn't all that much better here.
+
+Our unemployment rate may be much lower, but the underemployment rate is much closer.
 
 The US is super good at hiding all the people dying and suffering loss from things like frost bite.
 
