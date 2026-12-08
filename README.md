@@ -1,6 +1,16 @@
 # r
 
-Of course she probably didn't have to pay for her education.
+I'm fairly confident I would've been ok if I didn't fall ill with the lack of support I had.
+
+They gave me a place to sleep, that was all. That bed came with extensive put-downs and zero dollars for anything else.
+
+All the money I have I earned it myself. No one has given me a damn thing.
+
+The only substantial gift I ever received was a car from my uncle when I was in my late teens.
+
+---
+
+Of course she probably didn't have to pay for her education with her duel citizenship.
 
 Here in the good ol' USA an education comes with crushing lifelong debt or financial ruin.
 
