@@ -1,5 +1,41 @@
 # r
 
+Reminds me of a young female who helped with my small business roughly 10 years ago.
+
+She lived in south africa at the time.
+
+Stayed with relatives in a gated community.
+
+Worked at a pawn shop owned by her relatives.
+
+One day she told me the pawn shop wasn't earning enough, and either she or another employee had to be terminated.
+
+Well this other employee had kids. It was the only income supporting their family.
+
+She chose to terminate herself. Her relatives were angry. Told her: 'You won't survive making decisions like that. It's either you or them.'
+
+Now she is bleeding money without an income.
+
+Her parents were gone. Her mom left her some money when she died. Just enough to start a life.
+
+My advice to her was:
+
+If your relatives will kick you out fast for unpaid rent.
+
+If there aren't any jobs around you.
+
+Then move to an area where there is work before you run out of cash.
+
+That's what she did.
+
+Since then she got her MBA and moved to the UK.
+
+She is stronger than I am.
+
+But she also didn't have parents depending on her help.
+
+---
+
 But I still had hope back then.
 
 I stopped because I wasn't keen on begging for these 1k/mo apparently hard-to-get jobs.
