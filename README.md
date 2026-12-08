@@ -1,5 +1,11 @@
 # r
 
+Of course she probably didn't have to pay for her education.
+
+Here in the good ol' USA you need to make the choice between lifelong debt/financial ruin or an education.
+
+---
+
 Reminds me of a young female who helped with my small business roughly 10 years ago.
 
 She lived in south africa at the time.
