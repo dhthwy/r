@@ -20,7 +20,7 @@ No one was hiring.
 
 Then you put me in a very dark place just before things got really bad at home.
 
-It's wonderful.
+It's wonderful to meet folks who drain the hope out of you.
 
 You did me like this for years no different than this: https://www.youtube.com/watch?v=ZyJgauNQj1M&t=92s
 
