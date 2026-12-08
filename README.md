@@ -18,6 +18,12 @@ Then you put me in a very dark place just before things got really bad at home.
 
 It's wonderful.
 
+You did me like this for years no different than this: https://www.youtube.com/watch?v=ZyJgauNQj1M&t=92s
+
+You have no respect for life.
+
+Just fuckin people up for funzies while I was lettin you all the way into last year.
+
 ---
 
 <img width="267" height="150" alt="Screenshot 2026-12-07 201111" src="https://github.com/user-attachments/assets/3950b1b8-d612-4a4c-b411-5913265d677d" />
