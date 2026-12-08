@@ -1,5 +1,29 @@
 # r
 
+I'm sure her relatives were teaching her a lesson.
+
+She was very nice.
+
+But too much so.
+
+They were teaching her it's life and death out there. Especially in SA with their 50% unemployment rate.
+
+Although it isn't all that much better here. 
+
+The US is super good at hiding all the people dying and suffering loss from things like frost bite.
+
+We propaganda our own people too. It aint just Russia and China.
+
+Most people don't wanna look until it impacts them personally.
+
+That man she worked with resided in another country in Africa. An even poorer one.
+
+They all knew full well that loss of his job may have resulted in his kids dying.
+
+That's why she self terminated.
+
+---
+
 So just like her.
 
 There's only one logical choice: relocate, abandon.
