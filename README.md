@@ -2,7 +2,7 @@
 
 Of course she probably didn't have to pay for her education.
 
-Here in the good ol' USA you need to make the choice between lifelong debt/financial ruin or an education.
+Here in the good ol' USA an education comes with lifelong debt or financial ruin.
 
 ---
 
