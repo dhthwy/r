@@ -96,7 +96,7 @@ This whole god damned area is a soul crushing drain.
 
 ---
 
-Of course she probably didn't have to pay for her education with her duel citizenship.
+Of course she probably didn't have to pay for her education with her dual citizenship.
 
 Here in the good ol' USA an education comes with crushing lifelong debt or financial ruin.
 
