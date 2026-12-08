@@ -2,6 +2,8 @@
 
 https://www.youtube.com/shorts/BwqkUicyHtQ
 
+https://edramatica.com/File:Bluewafflenew.jpg
+
 ---
 
 In the meantime, I'll continue to bleed on local strangers.
