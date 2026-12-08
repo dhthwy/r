@@ -1,5 +1,29 @@
 # r
 
+But I still had hope back then.
+
+I stopped because I wasn't keen on begging for these 1k/mo apparently hard-to-get jobs.
+
+Nor did I want to drive 30+ minutes for one as the transportation costs would be too high.
+
+I had enough to make one big decision, but only enough for one.
+
+The money is simply not here in this area- not within reasonable driving distance.
+
+Poverty is severe and prevalent.
+
+But money flow is not static.
+
+A city can do do well for years and then hit a dry period for a long time possibly never recovering.
+
+Tho, it's hard for me to imagine money exiting the northestern corridor.
+
+So the smart thing to do is to go where the money is at.
+
+I needed my health to solve my problems.
+
+---
+
 Funny, I was just reading a complaint from someone trying to nab an amazon warehouse job.
 
 'There were several postings up just 5 minutes ago! Now they're gone?!?'
