@@ -1,5 +1,27 @@
 # r
 
+And no. I never asked anyone for money.
+
+But there was no offer available for 'How can I help you get back on your feet?'
+
+Just trash talk, unstable housing, living with my brother's drug use.
+
+Either live with that or be sick on the streets.
+
+Was already deep in the hole.
+
+I just got way way deeper post-covid.
+
+Then other bad people.
+
+Got super bad in '25.
+
+Now I don't have an excuse.
+
+Except for my mental health and my p's needs of assistance.
+
+---
+
 I'm fairly confident I would've been ok if I didn't fall ill with the lack of support I had.
 
 They gave me a place to sleep, that was all. That bed came with extensive put-downs and zero dollars for anything else.
