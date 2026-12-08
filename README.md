@@ -10,6 +10,8 @@ Didn't matter that I left my job on disability and terminated still disabled.
 
 I had to earn money on my own to fix my car and put gas in the tank.
 
+Couldn't drive for almost 10 years anyway.
+
 All the money I have I earned it myself. No one has given me a damn thing.
 
 The only substantial gift I ever received was a car from my uncle when I was in my late teens.
