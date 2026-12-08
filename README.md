@@ -8,6 +8,10 @@ All the money I have I earned it myself. No one has given me a damn thing.
 
 The only substantial gift I ever received was a car from my uncle when I was in my late teens.
 
+I said recently that I find work somewhere else I'm gonna relocate.
+
+This whole god damned area is a soul crushing drain.
+
 ---
 
 Of course she probably didn't have to pay for her education with her duel citizenship.
