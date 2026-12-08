@@ -20,6 +20,12 @@ Now I don't have an excuse.
 
 Except for my mental health and my p's needs of assistance.
 
+I can leave but I can never come back. Doesn't work that way. Not for me.
+
+That's why I said when I make that big decision. It fucking has to be right.
+
+No I fucking can't gamble it all away on some school.
+
 ---
 
 I'm fairly confident I would've been ok if I didn't fall ill with the lack of support I had.
