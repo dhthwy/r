@@ -62,7 +62,7 @@ Couldn't drive for almost 10 years anyway.
 
 All the money I have I earned it myself. No one has given me a damn thing.
 
-The only substantial gift I ever received was a car from my uncle when I was in my late teens.
+The only substantial gift I ever received was a car from my uncle when I was in my late teens and even then I had to give it to my parents.
 
 I said recently that I find work somewhere else I'm gonna relocate.
 
