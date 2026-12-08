@@ -1,5 +1,25 @@
 # r
 
+I'm not trying to be a jerk but life isn't fun and games for me.
+
+For me, moving out of state for work has its own complications- dealer that sold me my car left a lien on it.
+
+Yea I paid it off... but by the time I found out I had lost that proof.
+
+And they were super shady.
+
+So I haven't poked that nest.
+
+Owning a car saves heaps of money and serves as emergency shelter.
+
+With today's prices, it's way cheaper just to fix it than to buy another.
+
+Unfortunately I am not kidding.
+
+There has to be a path for me to make a living wage without traditional degree.
+
+---
+
 I can't speak, spell or write anymore.
 
 I am sure I can go work for a chicken plant separating chickens on some assembly line.
