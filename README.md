@@ -2,7 +2,7 @@
 
 Of course she probably didn't have to pay for her education.
 
-Here in the good ol' USA an education comes with lifelong debt or financial ruin.
+Here in the good ol' USA an education comes with crushing lifelong debt or financial ruin.
 
 ---
 
