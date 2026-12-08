@@ -4,6 +4,12 @@ I'm fairly confident I would've been ok if I didn't fall ill with the lack of su
 
 They gave me a place to sleep, that was all. That bed came with extensive put-downs and zero dollars for anything else.
 
+I had my car that needed fixing. Needed gas, etc to go out.
+
+Didn't matter that I left my job on disability and terminated still disabled.
+
+I had to earn money on my own to fix my car and put gas in the tank.
+
 All the money I have I earned it myself. No one has given me a damn thing.
 
 The only substantial gift I ever received was a car from my uncle when I was in my late teens.
