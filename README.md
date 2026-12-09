@@ -1,5 +1,21 @@
 # r
 
+My needs were very minimal.
+
+Just be able to survive.
+
+Shelter from extreme heat and cold.
+
+Safe place to sleep.
+
+Most of my personal belonings can go into storage.
+
+But even that runs $900 a month these days and that's for the poorest parts of the country.
+
+When most part time jobs top out at 1k/mo, that's a problem.
+
+---
+
 https://www.youtube.com/watch?v=IagYUKyS0cg
 
 starting there.
