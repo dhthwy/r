@@ -4,7 +4,7 @@ I mean it isn't a huge stretch- I go from debugging computers to debugging peopl
 
 I think I still have the brains and the physical capability to do it.
 
-Then I can be like this guy: https://www.youtube.com/shorts/LOCDw5Oy4wE
+Then I can be like this guy:  https://www.youtube.com/shorts/-mkK6PiDdJw
 
 ---
 
