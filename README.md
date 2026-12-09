@@ -1,5 +1,26 @@
 # r
 
+https://www.youtube.com/watch?v=IagYUKyS0cg
+
+starting there.
+
+I don't have years for school tho. not anymore.
+
+but who knows, maybe someone will give me a god damn floor to sleep on so i can work part-time and actually complete schooling with a good gpa.
+
+maybe up in N.E.
+
+funny thing. A few talks and this could've been figured out years ago.
+
+I know I.T. is out.
+Too old to break my back and knees in the typical trades.
+
+There was always health care. I just didn't consider it realistic because I thought I needed 6-8 years of schooling.
+
+But that isn't the case.
+
+---
+
 Mental health is #1 priority for me.
 
 Maybe hitting up new england would help.
