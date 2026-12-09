@@ -1,5 +1,13 @@
 # r
 
+I mean it isn't a huge stretch- I go from debugging computers to debugging people.
+
+I think I still have the brains and the physical capability to do it.
+
+Then I can be like this guy: https://www.youtube.com/shorts/LOCDw5Oy4wE
+
+---
+
 I found out last night that CNA is a prerequisite for a nearby nursing school.
 
 I didn't know that. I also didn't know you didn't need a 4-year degree.
