@@ -1,5 +1,43 @@
 # r
 
+I found out last night that CNA is a prerequisite for a nearby nursing school.
+
+I didn't know that. I also didn't know you didn't need a 4-year degree.
+
+Maybe that is the way.
+
+Still risky but maybe I can find out during CNA classes whether my essential tremor makes it a show stopper.
+
+Of course my living situation makes it very difficult to commit to traditional schooling.
+
+I need like 25 college credits for RN and 15 credits for LPN.
+
+Prefer something more technical but tech jobs in health care have far fewer job openings. Not IT.
+
+And you can work into your 70s as a nurse. Transition to telehealth or something to lessen physical demands.
+
+This could've been done. Do I have a few more years? Or do I have to do it living in a car?
+
+Once you get into nursing school tho, you gain access to decent peers who may have a room available.
+
+I wonder whether male nurses are less likely to be hired too.
+
+Gambling at my age sux.
+
+-
+
+I considered automotive. I could probably pass an ASE exam without even studying.
+
+But. It's hard on the body.
+
+Shops aren't typically climate controlled.
+
+I don't see myself working in that field into old age.
+
+Poor job security too relative to health care.
+
+---
+
 I'm not trying to be a jerk but life isn't fun and games for me.
 
 For me, moving out of state for work has its own complications- dealer that sold me my car left a lien on it.
