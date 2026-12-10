@@ -1,5 +1,21 @@
 # r
 
+nursing is a massive undertaking.
+
+mental health needs A+ for that.
+
+and there's upside to nurse practitioner. Basically a dr then. The dr's right testicle.
+
+would be exciting if my mental health wasnt so fucked up.
+
+gotta pay at least 1k just for the CNA with all the vacs and medical tests.
+
+Then I get to change adult diapers before I can even move on to nursing school.
+
+But at least there will be decent folks with brains instead of working with rock heads in a braindead style job.
+
+---
+
 See there was no 'most important.'
 
 Your stomach is not more important than your brain.
