@@ -9,7 +9,7 @@ Possible I spose.
 
 I appear to be in decent health...
 
-my lungs would be the main concern after 15 pack years. But I quit smoking in 2013 and only added 1.5 pack years since I quit again.
+my lungs would be the main concern after 15 pack years. But smoked from 2007 and quit in 2013 and only added 1.5 pack years since I quit again.
 
 I'm assuming the rest is fine long as my ear damage doesn't cause me vertigo again.
 
