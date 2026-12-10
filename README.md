@@ -1,5 +1,27 @@
 # r
 
+See there was no 'most important.'
+
+Your stomach is not more important than your brain.
+
+One malfunctioning organ leads to problems in other organs.
+
+That's why we fix problems before they spread, and we don't sit there with finger up ass until they get worse or impossible.
+
+Broke leads to more broke.
+
+Interesting thing is for a long time I begged for you to understand that.
+
+But all I got for a long time was 'stomach most important.'
+
+Here I am calling myself retarded.
+
+I could've been off your case and well on my way by now.
+
+Clearly that was not important to you long time.
+
+---
+
 My needs were very minimal.
 
 Just be able to survive.
