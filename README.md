@@ -1,5 +1,31 @@
 # r
 
+Realistically I'm not sure.
+
+Housing still up in the air.
+
+Have to do almost everything for my P's which takes an awful lot of time.
+
+And my mom has been emptying the fridge and making big messes.
+
+Basically like a toddler now.
+
+Too many energy drainers.
+
+Got nothin but that.
+
+So I spend money and enroll into things with mental health in the dumps.
+
+Altho CNA by itself isn't that hard.
+
+Still the worst work. Can't afford a roof over head with it if im stuck doing that and cannot progress.
+
+'MASSIVE Final Exam Review - Anatomy & Physiology 1 - ACE Your Test!'
+
+I knew a bunch of the answers already and just started looking into this.
+
+---
+
 'To persevere in the first-year transition period is to have a healthy mindset and finding reliable work relationships.'
 
 For many that's difference between those who succeed and those who do not.
