@@ -1,5 +1,19 @@
 # r
 
+6 years is a god awful fucking long time.
+
+Only get four more 6 year sets before I am god damn fucking 70.
+
+of course I am fucking pissed.
+
+talk about most important like that aint shit.
+
+you didn't stop to think..oh..no..you don't have brains.
+
+I forgot.
+
+---
+
 nursing is a massive undertaking.
 
 mental health needs A+ for that.
