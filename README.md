@@ -1,5 +1,14 @@
 # r
 
+<img width="719" height="633" alt="Screenshot_20261210_172108" src="https://github.com/user-attachments/assets/2a9a5676-3093-4bdd-87fa-2c77011eab4d" />
+
+
+that's what AI has to say about it.
+
+Possible I spose.
+
+---
+
 Realistically I'm not sure.
 
 Housing still up in the air.
