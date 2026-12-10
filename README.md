@@ -7,6 +7,26 @@ that's what AI has to say about it.
 
 Possible I spose.
 
+I appear to be in decent health...
+
+my lungs would be the main concern after 15 pack years. But I quit smoking in 2013 and only added 1.5 pack years since I quit again.
+
+I'm assuming the rest is fine long as my ear damage doesn't cause me vertigo again.
+
+My resting BP averages 106/72.
+
+My essential tremor can be probably be managed with meds if i need it.
+
+I don't know what other options there are.
+
+Truck driving is kind of a shitty career that doesn't pay well.
+
+automotive tech is similar.
+
+Most scientific related jobs are gonna require at least a master degree, and probably lacks upside paths like RN to NP.
+
+And if you aren't hands on, your job is at risk from AI.
+
 ---
 
 Realistically I'm not sure.
