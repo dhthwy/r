@@ -14,6 +14,12 @@ Then I get to change adult diapers before I can even move on to nursing school.
 
 But at least there will be decent folks with brains instead of working with rock heads in a braindead style job.
 
+And I won't be wasting my time sucking off 20 year old I.T. professionals to hire me.
+
+Even if I did get lucky there. I'll be constantly stressed about being laid off just like most I.T. pros.
+
+If you're gonna career, career in a field where your length of experience actually matters. That aint I.T.
+
 ---
 
 See there was no 'most important.'
