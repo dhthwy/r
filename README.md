@@ -1,5 +1,19 @@
 # r
 
+'To persevere in the first-year transition period is to have a healthy mindset and finding reliable work relationships.'
+
+For many that's difference between those who succeed and those who do not.
+
+You need good reliable people in your life.
+
+Hell all I needed was a god damn memory to draw from.
+
+People whose DNA have too much butt tissue in their brains.
+
+It is well you have a good protector there. No doubt wouldn't take much at all to convince you the world is flat.
+
+---
+
 6 years is a god awful fucking long time.
 
 Only get four more 6 year sets before I am god damn fucking 70.
