@@ -2,6 +2,10 @@
 
 High chance of supporting myself alone at least halfway into RN training/schooling.
 
+CNAs dont make jack $13-$15 hr expected. So may have to tap loans.
+
+And that assumes I am able to get licensed.
+
 Then I'll still be living minimally if I go for NP well into my 50s.
 
 The hope is that once an rn, won't have to take out loans to progress further as I don't want to be saddled with debt in my 50s.
@@ -11,6 +15,18 @@ I'll probably still live minimally anyway until I have enough savings.
 Paying 1k for a single bed rent is still robbery when you're only making $30/hr.
 
 My wish is that housing won't be so ridiculous by then.
+
+If I can get to NP though... I mean we see old DRs all the time.
+
+You can easily work into your 70s and 80s as a DR and some states allow NPs to start private independent practice.
+
+That's why I like this idea. Should be good job security and work until my body falls off.
+
+But I could find that it's tough to get in.
+
+That's the risk. Throw lots of money and time into something.. It may never work out.
+
+
 
 ---
 
