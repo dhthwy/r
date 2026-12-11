@@ -1,5 +1,21 @@
 # r
 
+See if I started years ago I could've done something like CRNA and make a lot more if I had discovered I'm really good with school.
+
+But can't work and CRNA at the same time so I'd have to save 3 years of living expenses first.
+
+Then there's age.. achieving that at 55 is tough.
+
+For that, I'd imagine they prefer younger people who have the chance to build substantial experiance while still having some youth.
+
+NP shouldn't be as difficult. It seems similar to your vanilla family dr. Can work and school simultaneously.
+
+You're just not a physician, you're a nurse with many powers and responsibilities of a physician.
+
+Must suck to have to explain that to people. 
+
+---
+
 I'll be pretty busy the next few years if i pursue this anyway.
 
 If I want to socialize with friends I'll have to hit up new england.
