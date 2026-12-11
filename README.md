@@ -1,5 +1,15 @@
 # r
 
+So it's
+
+CNA -> ADN -> RN -> BSN -> NP or maybe DNP
+
+Hopefully employer helps pay for tuition once I get the CNA.
+
+I'm assuming I can get the CNA. My uncle did in his late 40s or 50s.
+
+---
+
 See if I started years ago I could've done something like CRNA and make a lot more if I had discovered I'm really good with school.
 
 But can't work and CRNA at the same time so I'd have to save 3 years of living expenses first.
