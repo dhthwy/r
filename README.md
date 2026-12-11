@@ -24,6 +24,9 @@ And that makes it worse.
 
 RN is great because there are many other things in health care that overlap it in case I pivot to something else in HC.
 
+So mental health issues plus lack of knowing if there's actually any worthwhile opportunities really slowed me down.
+
+
 ---
 
 So it's
