@@ -1,5 +1,26 @@
 # r
 
+I'll be pretty busy the next few years if i pursue this anyway.
+
+If I want to socialize with friends I'll have to hit up new england.
+
+It's not really a want. It's a need.
+
+I guess I'll just have to be honest with those looking at hiring me:
+
+'You seem depressed.'
+
+'Well yes. I've been alone for nearly 20 years.
+
+The only stimulus I have are destructive toxic people.
+
+Wouldn't you be depressed?
+
+Friends are hard to find.
+'
+
+---
+
 The worst part is that I don't have any memories or nothin to look forward to.
 
 Just work and study. Just like I've done before.
