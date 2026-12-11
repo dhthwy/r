@@ -1,5 +1,31 @@
 # r
 
+It's scary when you're looking at the world and you feel like there is nothing out there.
+
+People say to pick a trade and take some courses at the local CC.
+
+But that's blindly wasting money if you can predetermine that it isn't a good fit.
+
+for example plumbing, electrician, hvac.
+
+All are highly physically demanding. None of those tend to pay very well.
+
+There might be some job security if your body holds up. But you're not likely to be able to continue into old age.
+
+50k/yr working a trade is just barely a living. Not enough to save for later years when SS money falls short.
+
+I'm sure there are other jobs out there that pay a living wage with a great chance of employment after training.
+
+I'm simply not aware of them.
+
+So I don't really have any fallback if RN doesn't work out.
+
+And that makes it worse.
+
+RN is great because there are many other things in health care that overlap it in case I pivot to something else in HC.
+
+---
+
 So it's
 
 CNA -> ADN -> RN -> BSN -> NP or maybe DNP
