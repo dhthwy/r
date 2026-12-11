@@ -1,5 +1,17 @@
 # r
 
+High chance of supporting myself alone at least halfway into RN training/schooling.
+
+Then I'll still be living minimally if I go for NP well into my 50s.
+
+The hope is that once an rn, won't have to take out loans to progress further as I don't want to be saddled with debt in my 50s.
+
+I'll probably still live minimally anyway until I have enough savings.
+
+My wish is that housing won't be so ridiculous by then.
+
+---
+
 <img width="719" height="633" alt="Screenshot_20261210_172108" src="https://github.com/user-attachments/assets/2a9a5676-3093-4bdd-87fa-2c77011eab4d" />
 
 
