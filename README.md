@@ -8,6 +8,8 @@ The hope is that once an rn, won't have to take out loans to progress further as
 
 I'll probably still live minimally anyway until I have enough savings.
 
+Paying 1k for a single room rent is still robbery when you're only making $30k/hr.
+
 My wish is that housing won't be so ridiculous by then.
 
 ---
