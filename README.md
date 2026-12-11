@@ -1,5 +1,15 @@
 # r
 
+The worst part is that I don't have any memories or nothin to look forward to.
+
+Just work and study. Just like I've done before.
+
+All by myself.
+
+https://www.youtube.com/shorts/ivIgW0KGGW0
+
+---
+
 High chance of supporting myself alone at least halfway into RN training/schooling.
 
 CNAs dont make jack $13-$15 hr expected. So may have to tap loans.
