@@ -8,6 +8,14 @@ Hopefully employer helps pay for tuition once I get the CNA.
 
 I'm assuming I can get the CNA. My uncle did in his late 40s or 50s.
 
+Well holy shit. I think finally found something that pays a living wage and I think I can actually do.
+
+Took 6 years all by myself to think about it.
+
+Maybe if I wasnt wasting my damn time coding or looking at other things.
+
+Social connections speed things way up because you can exchange a lot of information very quickly.
+
 ---
 
 See if I started years ago I could've done something like CRNA and make a lot more if I had discovered I'm really good with school.
