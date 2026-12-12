@@ -4,6 +4,16 @@ It's ok.
 
 As a fartmouth yourself, you can toot with your tooter all to yourself all day and night as per usual.
 
+https://www.youtube.com/shorts/utxzJ-UFJfo
+
+I probably said a 100 times it was all just a buncha fart.
+
+But you insisted you're the same.
+
+Then you showed me it is true.
+
+When the big choices you make affect others, you must own it.
+
 ---
 
 It's scary when you're looking at the world and you feel like there is nothing out there.
