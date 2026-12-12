@@ -16,6 +16,8 @@ Destructive people do the opposite.
 
 You know which camp you belong to.
 
+You spent YEARS showing me... especially recent years.
+
 ---
 
 It's ok.
