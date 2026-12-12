@@ -1,5 +1,37 @@
 # r
 
+```
+According to USDA data for 2024:
+US households
+Food insecurity	18.3 million
+Very low food security	7.2 million
+Food insecurity affecting both adults and children	3.3 million
+
+
+Here in the good ol' USA, we have an economic system in which unemployment is expected and accepted, yet access to basic necessities such as food and shelter is largely dependent upon employment.
+
+NEWS FLASH! Even what economists consider FULL EMPLOYMENT does not mean everyone who wants a job can get one.
+
+Not to mention that full employment counts those part-time one day a week jobs of which are pentiful!
+
+When neither sufficient employment nor housing is guaranteed, and the social safety net is lacking, homelessness becomes a natural consequence of the system's design, regardless of the circumstances that determine who ends up homeless
+
+Then there are those who manage to remain housed but live in poverty. Millions of households struggle to afford food. Some parents go without eating simply to feed their kids.
+
+
+The fact is, there simply aren't enough jobs out there that pay a living wage.
+
+And the few that do tend to be hyper competitive.
+
+So if you're going to FART ON PEOPLE.
+
+Do it to those who are spoiled immature jerks like yourself.
+
+Maturity isn't just age. It's intellectual, emotional and moral development.
+
+These are the facets of maturity that help us understand the realities of the world from the perspectives of others.
+```
+
 https://www.goodreads.com/quotes/335-when-someone-shows-you-who-they-are-believe-them-the
 
 I don't have time to fart around.
