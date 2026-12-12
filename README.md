@@ -1,5 +1,23 @@
 # r
 
+https://www.goodreads.com/quotes/335-when-someone-shows-you-who-they-are-believe-them-the
+
+I don't have time to fart around.
+
+I'm very likely out of time already.
+
+The difference between achieving my goals and not may very well boil down to all that time and money I wasted on a bunch of farts from tweedledick and tweedledumb.
+
+But that's what happens when you trust someone who makes the appearance that they're a decent person.
+
+Decent people tend to uplift and make things right when they hurt others.
+
+Destructive people do the opposite.
+
+You know which camp you belong to.
+
+---
+
 It's ok.
 
 As a fartmouth yourself, you can toot with your tooter all to yourself all day and night as per usual.
