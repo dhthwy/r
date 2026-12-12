@@ -1,5 +1,11 @@
 # r
 
+It's ok.
+
+As a fartmouth yourself, you can toot with your tooter all to yourself all day and night as per usual.
+
+---
+
 It's scary when you're looking at the world and you feel like there is nothing out there.
 
 People say to pick a trade and take some courses at the local CC.
