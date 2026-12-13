@@ -6,7 +6,7 @@ and if im lucky, maybe halfway thru an AD before shit goes too far south.
 
 Then the common reasons people are forced to drop out will apply to me.
 
-Unless I take on substantial loans.
+Unless I take on substantial loans which isn't so bad if it's just for a year.
 
 I had some time... but not really enough anymore.
 
