@@ -2,6 +2,8 @@
 
 https://www.youtube.com/shorts/fNt4dAmKlxY
 
+Be grateful you have what you have 'cause the vast majority will use you for one thing and give little to nothing in return.
+
 ---
 
 ```
