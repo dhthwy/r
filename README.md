@@ -18,7 +18,18 @@ Although CNA pays nothin, I find it hard to believe that is highly competitive.
 
 I guess there are some places that pay $20/hr instead of the typical $15 or less.
 
-So I'm supposed to say that I was inspired by one flew over the cucko's nest?
+So I'm supposed to say that I was inspired by one flew over the cuckoo's nest?
+
+I already got flash cards, college book on A&P.
+
+I don't know much latin or greek. Apparently I'm learning some of that too.
+
+Pass rate for CNA is high
+
+but it won't take much to screw me up.
+
+There's a reason I need to maintain a legal defense fund.
+
 
 ---
 
