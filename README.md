@@ -1,6 +1,6 @@
 # r
 
-Realistically I'll probably only be able to complete CNA training- provided I pass.
+Realistically I'll probably only be able to complete CNA training- provided I pass the gatekeepers.
 
 and if im lucky, maybe halfway thru an AD before shit goes too far south.
 
