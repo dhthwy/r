@@ -10,7 +10,7 @@ Unless I take on substantial loans.
 
 I had some time... but not really enough anymore.
 
-Apparently my transcripts note that I have a 3.7 GPA.
+Apparently my transcripts note that I have a 3.7 average GPA.
 
 and english is my weakest subject.
 
