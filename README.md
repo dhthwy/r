@@ -1,5 +1,27 @@
 # r
 
+I was out grocery shopping and started feeling dizzy again.
+
+And my tinnitus changed around that time.
+
+That can't happen.
+
+I feel like I'm missing pieces to a puzzle.
+
+If it's that easy to get into HC then why are people smarter than me working at mcdonalds?
+
+Maybe I'm wrong. Maybe they're highly selective on who gets to do that work.
+
+I can't afford the time or resources to be wrong.
+
+Although CNA pays nothin, I find it hard to believe that is highly competitive.
+
+I guess there are some places that pay $20/hr instead of the typical $15 or less.
+
+So I'm supposed to say that I was inspired by one flew over the cucko's nest?
+
+---
+
 https://www.youtube.com/shorts/fNt4dAmKlxY
 
 Be grateful you have what you have 'cause the vast majority will use you for one thing and give little to nothing in return.
