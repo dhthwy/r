@@ -1,5 +1,25 @@
 # r
 
+Realistically I'll probably only be able to complete CNA training- provided I pass.
+
+and if im lucky, maybe halfway thru an AD before shit goes too far south.
+
+Then the common reasons people are forced to drop out will apply to me.
+
+Unless I take on substantial loans.
+
+I had some time... but not really enough anymore.
+
+Apparently my transcripts note that I have a 3.7 GPA.
+
+and english is my weakest subject.
+
+But now I also gotta review again for placement tests since it's been so damn long.
+
+So that's nice.
+
+---
+
 So the answer to why do people get stuck working as CNA, mcdonalds, and other low paying jobs?
 
 Finances and lack of time for school mostly.
