@@ -12,7 +12,7 @@ I had some time... but not really enough anymore.
 
 Apparently my transcripts note that I have a 3.7 average GPA.
 
-and english is my weakest subject.
+and english is my weakest subject or it would've been nearly 4.
 
 But now I also gotta review again for placement tests since it's been so damn long.
 
