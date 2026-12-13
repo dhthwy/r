@@ -1,5 +1,16 @@
 # r
 
+
+Around 1k for vaccinations and immunity tests
+
+Around 1k for college prerequisites unless I can CLEP them but I need a grade C or better and I guess CLEPs aren't graded.
+
+Another few hundred or so for CNA.
+
+I guess it isn't too bad.
+
+---
+
 I was out grocery shopping and started feeling dizzy again.
 
 And my tinnitus changed around that time.
