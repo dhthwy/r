@@ -8,7 +8,7 @@ Transportation issues too.
 
 That is the essential support one needs to complete the RN program.
 
-After that you can go for NP and possibly support yourself with RN earnings.
+After that you can go for NP and possibly support yourself with RN earnings during training.
 
 ---
 
