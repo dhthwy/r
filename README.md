@@ -1,5 +1,16 @@
 # r
 
+So the answer to why do people get stuck working as CNA, mcdonalds, and other low paying jobs?
+
+Finances and lack of time for school mostly.
+
+Transportation issues too.
+
+That is the essential support one needs to complete the RN program.
+
+After that you can go for NP and possibly support yourself with RN earnings.
+
+---
 
 Around 1k for vaccinations and immunity tests
 
