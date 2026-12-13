@@ -4,6 +4,12 @@ https://www.youtube.com/shorts/fNt4dAmKlxY
 
 Be grateful you have what you have 'cause the vast majority will use you for one thing and give little to nothing in return.
 
+There will be another market crash.
+
+I knew people who lost their whole 401k retirement savings from the last one.
+
+Next one probably AI due to the super fast investment without oversight.
+
 ---
 
 ```
