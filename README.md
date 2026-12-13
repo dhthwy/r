@@ -1,5 +1,9 @@
 # r
 
+https://www.youtube.com/shorts/fNt4dAmKlxY
+
+---
+
 ```
 According to USDA data for 2024:
 US households
