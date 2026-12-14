@@ -1,5 +1,19 @@
 # r
 
+https://www.reddit.com/r/Fayettenam/comments/1yjtt5z/how_do_i_survive_on_my_own_here/
+
+Same shit. See this all the time.
+
+The common advice is: military.
+
+Cause the area is designed for it.
+
+Civilians get screwed.
+
+So forget about me. Too late.
+
+---
+
 My mental health is likely too f'd up anyway.
 
 If I was like I was years ago... then it would've just been anxiety.
