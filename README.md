@@ -1,5 +1,15 @@
 # r
 
+If COL wasn't so damn high I wouldn't have to worry so much about it...
+
+But CNA is typically $15. Just no way you can work enough to support yourself and put yourself through school with that pay.
+
+For a demanding curriculum, probably no more than 24 hours a week and that's assuming there isn't several hours of time sink just going back n forth.
+
+And there aren't any other jobs that I'm aware of that will pay any more than that without connections or extensive training.
+
+---
+
 Realistically I'll probably only be able to complete CNA training- provided I pass the gatekeepers.
 
 and if im lucky, maybe halfway thru an AD before shit goes too far south.
