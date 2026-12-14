@@ -10,7 +10,7 @@ Cause the area is designed for it.
 
 Civilians get screwed.
 
-So forget about me. Too late.
+So forget about me. Too late for me to fix.
 
 ---
 
