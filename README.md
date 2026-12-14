@@ -1,5 +1,9 @@
 # r
 
+https://lawandcrime.com/crime/man-pleads-guilty-to-murdering-5-year-old-girl-whose-mother-sold-her-for-sexual-assault-but-prosecutors-must-still-prove-case-in-trial/
+
+---
+
 https://www.reddit.com/r/Fayettenam/comments/1yjtt5z/how_do_i_survive_on_my_own_here/
 
 Same shit. See this all the time.
