@@ -1,5 +1,31 @@
 # r
 
+Well I spose 40 hours would work too, long as commute times don't add much more.
+
+Still poverty at $15/hr. My hope is that HC employers are more likely to accomodate edumucation.
+
+1 year general ed.
+
+Then I have to wait until they let me in to their program.
+
+Then another 2 years.
+
+I might have another 2 years, but very unsettling things are likely to happen within that time frame.
+
+Definitely not a stable situation.
+
+That's not good for school.
+
+I'm not pessimistic on purpose.
+
+I studied why people have to withdraw.
+
+No one wants to withdraw.
+
+They do it because rent comes first.
+
+---
+
 If COL wasn't so damn high I wouldn't have to worry so much about it...
 
 But CNA is typically $15. Just no way you can work enough to support yourself and put yourself through school with that pay.
