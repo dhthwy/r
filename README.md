@@ -1,5 +1,17 @@
 # r
 
+My mental health is likely too f'd up anyway.
+
+If I was like I was years ago... then it would've just been anxiety.
+
+There is so much more wrong with me now.
+
+And even worse situation too.
+
+For one thing, it slows me down to a crawl and that is simply not compatible when pursuing a degree.
+
+---
+
 Well I spose 40 hours would work too, long as commute times don't add much more.
 
 Still poverty at $15/hr. My hope is that HC employers are more likely to accomodate edumucation.
