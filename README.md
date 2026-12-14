@@ -24,6 +24,8 @@ No one wants to withdraw.
 
 They do it because rent comes first.
 
+Basically, until you get a professional license, you're living poor and on the edge.
+
 ---
 
 If COL wasn't so damn high I wouldn't have to worry so much about it...
