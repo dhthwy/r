@@ -1,5 +1,13 @@
 # r
 
+
+
+https://github.com/user-attachments/assets/d3dc3bc9-3d57-474f-af99-cb54b74cea32
+
+I really don't have it in me to fart around with people like that anymore :)
+
+---
+
 https://lawandcrime.com/crime/man-pleads-guilty-to-murdering-5-year-old-girl-whose-mother-sold-her-for-sexual-assault-but-prosecutors-must-still-prove-case-in-trial/
 
 ---
