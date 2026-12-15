@@ -1,6 +1,6 @@
 # r
 
-If things were looking better for me when I could fart around all day long just you do.
+If things were looking better for me then I could fart around all day long just like you do.
 
 But I really can't waste my resources on people who have a long history of not giving a damn.
 
