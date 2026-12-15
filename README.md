@@ -1,6 +1,10 @@
 # r
 
+If things were looking better for me when I could fart around all day long just you do.
 
+But I really can't waste my resources on people who have a long history of not giving a damn.
+
+---
 
 https://github.com/user-attachments/assets/d3dc3bc9-3d57-474f-af99-cb54b74cea32
 
