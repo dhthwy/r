@@ -6,6 +6,8 @@ But I really can't waste my resources on people who have a long history of not g
 
 Jerk #1 and Jerk #2. Always farting on people who are dying. Super nice.
 
+You're the exact reason I never ask anyone for a god damn thing.
+
 ---
 
 https://github.com/user-attachments/assets/d3dc3bc9-3d57-474f-af99-cb54b74cea32
