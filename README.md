@@ -2,7 +2,9 @@
 
 If things were looking better for me then I could fart around all day long just like you do.
 
-But I really can't waste my resources on people who have a long history of not giving a damn.
+But I really can't waste my resources on people who have a long history of not giving a damn especially when giving a damn could've changed things when I had time to change them.
+
+Jerk #1 and Jerk #2. Always farting on people who are dying. Super nice.
 
 ---
 
