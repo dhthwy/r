@@ -1,5 +1,19 @@
 # r
 
+I don't know what the fuck im thinking of anyhow.
+
+I'm in constant pain.
+
+Half the time im in so much pain i can't concentrate on anything else.
+
+Thats what happens when your spine is fucked up.
+
+Pain everywhere.
+
+Guess I'm gonna end up like that guy that had to go to jail for help.
+
+---
+
 If things were looking better for me then I could fart around all day long just like you do.
 
 But I really can't waste my resources on people who have a long history of not giving a damn especially when giving a damn could've changed things when I had time to change them.
