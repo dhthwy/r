@@ -16,6 +16,10 @@ You would've already provided me with the means for some real connection JUST li
 
 You don't wanna talk to me? Fine. No problem. Go to hell bitch.
 
+Actions over words bitch.
+
+I already done tried. Many times. IT WAS YOU that disconnected me.
+
 ---
 
 I suppose you can think about how life might be if you weren't a monster.
