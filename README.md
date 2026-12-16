@@ -1,5 +1,23 @@
 # r
 
+"Who you show up for?"
+
+You answered that question many times already. That's why I am here like this.
+
+"Selectively choosing who to be loyal to."
+
+You've had no issues having me rot simply to give everyone else more time who already have all the time.
+
+And the #1 reason is simply:
+
+If you weren't a fake ass destructive bitch...
+
+You would've already provided me with the means for some real connection JUST like you do for everyone else!
+
+You don't wanna talk to me? Fine. No problem. Go to hell bitch.
+
+---
+
 I suppose you can think about how life might be if you weren't a monster.
 
 Whether you did it all on your own or had someone else do it.
