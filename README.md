@@ -1,5 +1,15 @@
 # r
 
+'Like why are they so angry? Like we likes games.'
+
+Like they could've bought an education with that.
+
+Like they could've bought a car with that.
+
+For what? A monster.
+
+---
+
 "Who you show up for?"
 
 You answered that question many times already. That's why I am here like this.
