@@ -7,7 +7,13 @@ Actually, you're Jeremy Williams.
 ```
 At some point prior to the murder, Holland's mother, Kristy Marie Siple (AKA Christie Hoskins) had come to an agreement with Jeremy Tremaine Williams to allow him to rape Holland in exchange for $2,500, which was later reduced to $1,300, although Williams never paid her either amount.
 
-On the night of December 12, 2021, the 5-year-old Holland was taken from her home by Williams and brought to an abandoned home he had formerly owned. Williams raped and sodomized the girl, forcing her to perform oral sex, while filming the acts. He also forced Holland to consume methamphetamine. After this was done, Williams used a ligature to strangle Holland, killing her. After she died, Williams committed further sexual assaults upon her corpse and continued to film the acts.
+On the night of December 12, 2021, the 5-year-old Holland was taken from her home by Williams and brought to an abandoned home he had formerly owned.
+
+Williams raped and sodomized the girl, forcing her to perform oral sex, while filming the acts.
+
+He also forced Holland to consume methamphetamine. After this was done, Williams used a ligature to strangle Holland, killing her.
+
+After she died, Williams committed further sexual assaults upon her corpse and continued to film the acts.
 ```
 
 You like that dontcha.
