@@ -1,5 +1,13 @@
 # r
 
+I suppose you can think about how life might be if you weren't a monster.
+
+Whether you did it all on your own or had someone else do it.
+
+There is no difference.
+
+---
+
 https://en.wikipedia.org/wiki/Murder_of_Kamarie_Holland
 
 Actually, you're Jeremy Williams.
