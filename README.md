@@ -20,6 +20,8 @@ Actions over words bitch.
 
 I already done tried. Many times. IT WAS YOU that disconnected me.
 
+Wanna be a monster? GET TREATED LIKE ONE.
+
 ---
 
 I suppose you can think about how life might be if you weren't a monster.
