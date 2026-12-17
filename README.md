@@ -1,5 +1,7 @@
 # r
 
+https://www.youtube.com/shorts/Cl0l2CIexNo
+
 https://www.youtube.com/shorts/xy86UpeDROQ
 
 This is the longest stretch I've ever gone where I've been unable to do jack shit.
