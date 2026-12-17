@@ -1,5 +1,9 @@
 # r
 
+I remember everything, asshole.
+
+---
+
 'Like why are they so angry? Like we likes games.'
 
 Like they could've bought an education with that.
