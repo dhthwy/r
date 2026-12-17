@@ -2,7 +2,9 @@
 
 This is the longest stretch I've ever gone where I've been unable to do jack shit.
 
-I thank you for that.
+OVER 6 YEARS.
+
+I thank you for that, asshole.
 
 Next I'll be spending money on schooling, etc.
 
