@@ -2,6 +2,8 @@
 
 It's not a bad thing to display my appreciation for all those years of your lies, bullshit, and harm you caused me. :)
 
+DROWN. I cheerlead that! Hey. At least I am honest!
+
 Actually that's a wonderful name for you.
 
 Phallia.
