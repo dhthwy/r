@@ -1,5 +1,11 @@
 # r
 
+You call yourselves two peas in a pod..
+
+But I say you're https://en.wikipedia.org/wiki/Diphallia
+
+---
+
 "You were scared of an honest man in chains and broke bread with the devil because he smiled at you."
 
 Remember that one for sure because this is it. :)
