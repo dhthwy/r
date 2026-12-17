@@ -1,5 +1,17 @@
 # r
 
+This is the longest stretch I've ever gone where I've been unable to do jack shit.
+
+I thank you for that.
+
+Next I'll be spending money on schooling, etc.
+
+I won't have time to fuck around with evil monsters like you.
+
+But I'll still share a fuck you and hope you drown.
+
+---
+
 I remember everything, asshole.
 
 Waste my time.
