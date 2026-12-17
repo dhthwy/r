@@ -2,6 +2,14 @@
 
 I remember everything, asshole.
 
+Waste my time.
+
+Waste my resources.
+
+Act like a fuckin monster to me.
+
+Way to go scumbag!
+
 ---
 
 'Like why are they so angry? Like we likes games.'
