@@ -1,5 +1,11 @@
 # r
 
+"You were scared of an honest man in chains and broke bread with the devil because he smiled at you."
+
+Remember that one for sure because this is it. :)
+
+---
+
 https://www.youtube.com/shorts/Cl0l2CIexNo
 
 https://www.youtube.com/shorts/xy86UpeDROQ
