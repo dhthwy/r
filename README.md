@@ -8,6 +8,10 @@ You call yourselves two peas in a pod..
 
 But I say you're https://en.wikipedia.org/wiki/Diphallia
 
+https://www.youtube.com/shorts/T2-Bi-gWcNY
+
+Grossed me out long ago. You're a PermaSoft manufacturer.
+
 ---
 
 "You were scared of an honest man in chains and broke bread with the devil because he smiled at you."
