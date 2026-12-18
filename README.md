@@ -10,6 +10,8 @@ I remember that long time.
 
 Think I'd ever trust you again. Hell no.
 
+Eye for an eye BITCH.
+
 ---
 
 Given that you're a maker of PermaSoft products, it was silly to think I'd waste my time.
