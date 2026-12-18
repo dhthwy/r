@@ -1,5 +1,9 @@
 # r
 
+https://genius.com/Wheeler-walker-jr-fuck-you-bitch-lyrics
+
+fuck you bitch. fuck you today. fuck you tomorrow. fuck you every day.
+
 https://www.youtube.com/watch?v=qVXG1XlPYcw - perhaps that will teach you some god damn humility you sorry excuse for an ANIMAL.
 
 But no. It won't.
