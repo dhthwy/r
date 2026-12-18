@@ -1,5 +1,13 @@
 # r
 
+https://www.youtube.com/watch?v=qVXG1XlPYcw - perhaps that will teach you some god damn humility you sorry excuse for an ANIMAL.
+
+But no. It won't.
+
+I suspect the seminal fluid that conceived you had a bite of feces on the way the down.
+
+---
+
 It's not a bad thing to display my appreciation for all those years of your lies, bullshit, and harm you caused me. :)
 
 DROWN. I cheerlead that! Hey. At least I am honest!
