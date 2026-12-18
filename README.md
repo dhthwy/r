@@ -14,6 +14,12 @@ Eye for an eye BITCH.
 
 Don't you ever forget the evil you did to me.
 
+You're no different. NO DIFFERENT AT ALL.
+
+To the bullies who try to make others commit suicide.
+
+That is who you are.
+
 ---
 
 Given that you're a maker of PermaSoft products, it was silly to think I'd waste my time.
