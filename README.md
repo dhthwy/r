@@ -1,5 +1,17 @@
 # r
 
+'They are looking for other people.
+
+I must obey to cut you out.'
+
+Those words. But also backed by your very own actions around that same time.
+
+I remember that long time.
+
+Think I'd ever trust you again. Hell no.
+
+---
+
 Given that you're a maker of PermaSoft products, it was silly to think I'd waste my time.
 
 For a friend, maybe.
