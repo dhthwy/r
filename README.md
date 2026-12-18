@@ -1,5 +1,17 @@
 # r
 
+Given that you're a maker of PermaSoft products, it was silly to think I'd waste my time.
+
+For a friend, maybe.
+
+But you are no friend of mine.
+
+You didn't set things right when you could've.
+
+You just continued to do me wrong like the god damned monster you are.
+
+---
+
 https://genius.com/Wheeler-walker-jr-fuck-you-bitch-lyrics
 
 fuck you bitch. fuck you today. fuck you tomorrow. fuck you every day.
