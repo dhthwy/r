@@ -1,5 +1,9 @@
 # r
 
+So happy the diphallia was able to have romantic outings outside the country.
+
+---
+
 'They are looking for other people.
 
 I must obey to cut you out.'
