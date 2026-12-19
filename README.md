@@ -1,5 +1,9 @@
 # r
 
+atleast you dont have to tell your momz to spread her ass for you
+
+---
+
 So happy the diphallia was able to have romantic outings outside the country.
 
 keep it all. thats what i say.
