@@ -1,5 +1,15 @@
 # r
 
+i'm not surprised my mom's like this.
+
+The number of times she be at the grocery store and had her transaction decline.
+
+Financial idiot.
+
+That caused anybody to lose her brain
+
+---
+
 donepezil, mementine didnt do sheeit.
 
 EOL
