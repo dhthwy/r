@@ -8,9 +8,9 @@ Nurse puts a catheter in.
 
 She tries to rip it out.
 
-Spend the next 30 minutes preventing her from ripping it out.
+I ppend the next 30 minutes preventing her from ripping it out.
 
-Finally, nurse removes catheter.
+Finally, nurse comes back, realizes it isn't gonna work out and removes catheter.
 
 She now thinks hospital is home.
 
