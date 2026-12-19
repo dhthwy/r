@@ -4,9 +4,9 @@ i'm not surprised my mom's like this.
 
 The number of times she be at the grocery store and had her transaction decline.
 
-Financial idiot.
+cause my dad is a Financial idiot.
 
-That caused anybody to lose her brain
+That'll cause anybody to lose her brain
 
 ---
 
