@@ -1,5 +1,15 @@
 # r
 
+I can talk about things all day.
+
+Bottom line is that I'm at the end of the line.
+
+Since I'm not even sure if I'm able, I won't be able to things without assistance for myself.
+
+It's for these very reasons I was upset in the past.
+
+---
+
 i'm not surprised my mom's like this.
 
 The number of times she be at the grocery store and had her transaction decline.
