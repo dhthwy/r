@@ -9,7 +9,7 @@ I see they left the fence my father installed.
 
 That's the living room.
 
-First door from the right is the attic, then the front door, and leftmost is the pantry door.
+First door from the right is the basement, then the front door, and leftmost is the pantry door.
 
 Big yard.
 
