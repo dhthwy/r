@@ -3,7 +3,7 @@
 
 <img width="896" height="623" alt="Screenshot_20261220_191055" src="https://github.com/user-attachments/assets/912f63d2-fb48-4d3f-85e8-2f115e188a89" />
 
-I see they left the fence my father installed.
+I see they left the fence my father installed. That house was in the family for decades.
 
 <img width="1007" height="738" alt="Screenshot_20261220_191124" src="https://github.com/user-attachments/assets/1bed6fa4-f282-4ab1-92db-2832d94f4b13" />
 
