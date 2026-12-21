@@ -19,7 +19,7 @@ Then my dad said he wanted to move south with no job or housing to live in the c
 
 They made 80k/yr then.
 
-To move down south for $30k/yr combined working the same jobs.
+To move down south for $30k/yr combined working twice as hard doing the the same jobs until it made one of them sick.
 
 I wish I did more for my mom.
 
