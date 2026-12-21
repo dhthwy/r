@@ -1,5 +1,32 @@
 # r
 
+
+<img width="896" height="623" alt="Screenshot_20261220_191055" src="https://github.com/user-attachments/assets/912f63d2-fb48-4d3f-85e8-2f115e188a89" />
+
+I see they left the fence my father installed.
+
+<img width="1007" height="738" alt="Screenshot_20261220_191124" src="https://github.com/user-attachments/assets/1bed6fa4-f282-4ab1-92db-2832d94f4b13" />
+
+That's the living room.
+
+First door from the right is the attic, then the front door, and leftmost is the pantry door.
+
+Big yard.
+
+Was $650 mortgage payments.
+
+Then my dad said he wanted to move south with no job or housing to live in the cockroach tenements.
+
+They made 80k/yr then.
+
+To move down south for $30k/yr combined working the same jobs.
+
+I wish I did more for my mom.
+
+I was a terrible son.
+
+---
+
 I can talk about things all day.
 
 Bottom line is that I'm at the end of the line.
