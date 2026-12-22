@@ -1,5 +1,33 @@
 # r
 
+It was always about survival.
+
+https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html
+
+
+Blue collar workers have been taking it up the butt for decades.
+
+There isn't any blue collar trade that I'm aware of that won't break a young adult's knees and back. Nevermind an old person.
+
+Back breaking work for lowish pay.
+
+I haven't even been able to study much for days because I'm constantly taking care of other things.
+
+Now I'm approaching old age.
+
+Train to do what?
+
+AI *is* taking white collar jobs- it is taking the decent paying ones.
+
+Ironically, the social workers you go to for help are not paid a living wage themselves.
+
+Should make for an interesting conversation.
+
+'With the amount of money you earn, you should be homeless. How do you keep a roof over your head?'
+
+Can't keep a roof on 30k/yr.
+
+---
 
 <img width="896" height="623" alt="Screenshot_20261220_191055" src="https://github.com/user-attachments/assets/912f63d2-fb48-4d3f-85e8-2f115e188a89" />
 
