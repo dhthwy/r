@@ -1,5 +1,7 @@
 # r
 
+No time or too little time would do more harm than good. Hence my issue with that.
+
 It was always about survival.
 
 https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html
