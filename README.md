@@ -1,5 +1,18 @@
 # r
 
+<img width="710" height="236" alt="Screenshot_20261223_010453" src="https://github.com/user-attachments/assets/c7a5112f-e6f3-4292-bc4b-c9fd5ff8310c" />
+
+
+<img width="750" height="844" alt="Screenshot_20261223_010508" src="https://github.com/user-attachments/assets/9c915b5c-4dfd-4335-a722-b7f2f2aa12b2" />
+
+
+See I needed a trailer I could put in storage if needed.
+
+But jesus. TOo many bolts.
+
+
+---
+
 <img width="1179" height="641" alt="image" src="https://github.com/user-attachments/assets/6587f4bc-8853-4c1b-bbfd-8805b3477ade" />
 
 well, wasn’t the bank nice.
