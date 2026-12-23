@@ -1,5 +1,15 @@
 # r
 
+<img width="1179" height="641" alt="image" src="https://github.com/user-attachments/assets/6587f4bc-8853-4c1b-bbfd-8805b3477ade" />
+
+well, wasn’t the bank nice.
+
+I didn’t think I was gonna get that.
+
+
+
+——
+
 No time or too little time would do more harm than good. Hence my issue with that.
 
 It was always about survival.
