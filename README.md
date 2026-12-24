@@ -1,5 +1,11 @@
 # r
 
+https://www.youtube.com/shorts/zOT9xpL_PBI
+
+See that's why the government's been cracking down on immigrants.
+
+---
+
 <img width="710" height="236" alt="Screenshot_20261223_010453" src="https://github.com/user-attachments/assets/c7a5112f-e6f3-4292-bc4b-c9fd5ff8310c" />
 
 
