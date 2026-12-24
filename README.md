@@ -1,8 +1,12 @@
 # r
 
-https://www.youtube.com/shorts/zOT9xpL_PBI
 
-See that's why the government's been cracking down on immigrants.
+https://www.youtube.com/shorts/5jjqQFpXkH8
+
+I don't know if that work is for me.
+
+https://www.youtube.com/shorts/5fdHF8HWDpk
+
 
 ---
 
